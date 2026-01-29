@@ -1,0 +1,9 @@
+{
+  "name": "AIVOCARE — Patient–Doctor Emergency SOS",
+  "description": "A comprehensive healthcare mobile app simulation featuring instant SOS alerts, doctor bookings, prescription OCR, and real-time emergency monitoring for patients and doctors.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
